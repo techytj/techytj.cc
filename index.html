@@ -117,9 +117,30 @@ main{padding-bottom:80px}
 .about p{color:var(--text-soft);font-size:.98rem;margin:0 0 .7em}
 .about p:last-child{margin:0}
 .about strong{color:var(--text)}
+.winnote{margin-top:14px;max-width:760px;padding:0;overflow:hidden}
+.winnote:hover{transform:none}
+.winnote summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:14px 18px}
+.winnote summary::-webkit-details-marker{display:none}
+.winnote .wn-icon{width:36px;height:36px;flex:none;border-radius:10px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand)}
+.winnote .wn-text{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}
+.winnote .wn-text b{font-size:.96rem;color:var(--text)}
+.winnote .wn-text span{font-size:.86rem;color:var(--muted)}
+.winnote .wn-chev{color:var(--muted);flex:none;transition:transform .2s ease}
+.winnote[open] .wn-chev{transform:rotate(180deg)}
+.winnote .wn-body{padding:2px 18px 16px 68px;color:var(--text-soft);font-size:.94rem}
+.winnote .wn-body p{margin:0 0 .75em}
+.winnote .wn-body p:last-child{margin:0}
+.winnote .wn-body strong{color:var(--text)}
+@media (max-width:480px){.winnote .wn-body{padding:2px 16px 16px}.winnote summary{padding:14px 16px}}
 .about-mark{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;
   background:linear-gradient(145deg,var(--brand),color-mix(in srgb,var(--brand) 55%, var(--accent)));box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
-@media (max-width:480px){.card.about{flex-direction:column;gap:12px;padding:18px}}
+@media (max-width:480px){
+  .card.about{gap:14px;padding:18px 16px}
+  .about-mark{width:34px;height:34px;border-radius:10px;font-size:15px}
+  .winnote .wn-text span{display:none}
+  .dl-main .size{display:none}
+  .winnote .wn-icon{width:32px;height:32px}
+}
 .card-title{min-width:0;flex:1}
 .card-title h2{margin:0 0 4px}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.85rem;color:var(--muted)}
@@ -132,6 +153,7 @@ main{padding-bottom:80px}
 .downloads{padding:18px 22px 0}
 .dl-main{width:100%;margin-bottom:12px}
 .dl-main .size{opacity:.75;font-weight:500;white-space:nowrap}
+.dl-main .fn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .no-os{font-size:.88rem;color:var(--muted);margin:0 0 10px}
 .files{border:1px solid var(--border);border-radius:var(--r-sm);overflow:hidden}
 .files li+li{border-top:1px solid var(--border)}
@@ -255,6 +277,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <p>Everything here is <strong>vibe coded with AI</strong> and was made first for my own use. I'm sharing it in case others find it useful too. It's free, with no ads and no tracking.</p>
       </div>
     </aside>
+    <details class="card winnote">
+      <summary>
+        <span class="wn-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5l7.5-1v7H3zM11.5 4.3L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg></span>
+        <span class="wn-text"><b>A note about the Windows downloads</b><span>Windows may warn you before installing. Here's why, and how to continue.</span></span>
+        <svg class="wn-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+      </summary>
+      <div class="wn-body">
+        <p>None of the Windows installers here are code-signed yet. Signing is how Windows recognizes who made a program, and without it you'll likely see a blue <strong>"Windows protected your PC"</strong> screen when you run the installer. To continue, click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+        <p><strong>Why they aren't signed:</strong> a code-signing certificate that Windows trusts costs a few hundred dollars every year, and it has to be renewed to keep working. These apps are free with no ads, so there's no income to cover that. There are programs that sign open-source projects for free, but they're meant for projects with a track record: ones that have been around for a while, are actively maintained and have a community of users. These apps are still new, so once they've built up that history I'll apply.</p>
+        <p>The warning doesn't mean anything is wrong with the app. It only means Windows doesn't know the publisher yet. If you'd rather check for yourself, all the source code is public on GitHub, and every installer is built there automatically from that code. If signing becomes possible later, future versions will be signed.</p>
+      </div>
+    </details>
   </div>
 </section>
 
