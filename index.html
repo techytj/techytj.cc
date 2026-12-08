@@ -110,6 +110,16 @@ main{padding-bottom:80px}
 .app-icon.has-img{background:transparent!important;box-shadow:0 1px 2px rgba(0,0,0,.12)}
 .app-icon.has-img::before{content:none}
 .app-icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.card.about{margin-top:28px;max-width:760px;padding:22px 24px;display:flex;flex-direction:row;gap:18px;align-items:flex-start;
+  background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(6px)}
+.about:hover{transform:none}
+.about p.eyebrow{margin:2px 0 6px;font-size:.78rem;color:var(--brand)}
+.about p{color:var(--text-soft);font-size:.98rem;margin:0 0 .7em}
+.about p:last-child{margin:0}
+.about strong{color:var(--text)}
+.about-mark{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;
+  background:linear-gradient(145deg,var(--brand),color-mix(in srgb,var(--brand) 55%, var(--accent)));box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+@media (max-width:480px){.card.about{flex-direction:column;gap:12px;padding:18px}}
 .card-title{min-width:0;flex:1}
 .card-title h2{margin:0 0 4px}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.85rem;color:var(--muted)}
@@ -233,6 +243,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <h1>Things I've built</h1>
     <p class="lede">Free apps and tools I've made and released. Every download comes straight from GitHub, with notes on what changed.</p>
     <div class="stats" id="stats"></div>
+    <aside class="about card">
+      <div class="about-mark">T</div>
+      <div>
+        <p class="eyebrow">About me</p>
+        <p>I started writing code back in the '80s, then stepped away while the tools moved on without me. Discovering AI changed that. It gave me a way to bring some recent ideas I had to life.</p>
+        <p>Everything here is <strong>vibe coded with AI</strong> and was made first for my own use. I'm sharing it in case others find it useful too. It's free, with no ads and no tracking.</p>
+      </div>
+    </aside>
   </div>
 </section>
 
