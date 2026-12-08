@@ -357,6 +357,10 @@ function inline(s){
   s=s.replace(/(^|[^*])\*([^*\s][^*]*)\*/g,"$1<em>$2</em>");
   s=s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,function(_,t,u){
     return '<a href="'+esc(safeUrl(u.replace(/&amp;/g,"&")))+'" rel="noopener">'+t+"</a>";});
+  /* bare web addresses become links (markdown links above are preceded by "(" so they're skipped) */
+  s=s.replace(/(^|\s)(https?:\/\/[^\s<]*[^\s<.,;:!?)'"])/g,function(_,pre,u){
+    var href=u.replace(/&amp;/g,"&");
+    return pre+'<a href="'+esc(safeUrl(href))+'" rel="noopener">'+u.replace(/^https?:\/\//,"").replace(/\/$/,"")+"</a>";});
   return s;
 }
 /* small, safe markdown: paragraphs, bullet lists, headings, inline styles */
