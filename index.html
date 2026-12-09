@@ -427,7 +427,7 @@ var DL='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="curr
 var CHEV='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
 var GH='<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0012 2z"/></svg>';
 var HUES=[[217,163],[160,200],[262,217],[24,340],[190,140],[330,262]];
-var ICONS={"T-S-Solitaire-Trio":"/icons/T-S-Solitaire-Trio.svg","nubby-nibbles":"/icons/nubby-nibbles.png","lattice":"/icons/lattice.png","whosees":"/icons/whosees.svg"};
+var ICONS={"T-S-Solitaire-Trio":"/icons/T-S-Solitaire-Trio.svg","nubby-nibbles":"/icons/nubby-nibbles.png","lattice":"/icons/lattice.png","whosees":"/icons/whosees.svg","jewel-spiral":"/icons/jewel-spiral.png"};
 function iconHtml(repo,letter,bg){
   var src=ICONS[repo]||("https://raw.githubusercontent.com/"+USER+"/"+encodeURIComponent(repo)+"/HEAD/.github/icon.png");
   return '<div class="app-icon has-img" style="background:'+bg+'" data-l="'+esc(letter)+'"><img src="'+esc(src)+'" alt="" width="48" height="48" loading="lazy" onerror="this.parentNode.classList.remove(\'has-img\');this.remove()"></div>';
