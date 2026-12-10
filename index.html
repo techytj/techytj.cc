@@ -289,6 +289,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <p>The warning doesn't mean anything is wrong with the app. It only means Windows doesn't know the publisher yet. If you'd rather check for yourself, all the source code is public on GitHub, and every installer is built there automatically from that code. If signing becomes possible later, future versions will be signed.</p>
       </div>
     </details>
+    <details class="card winnote">
+      <summary>
+        <span class="wn-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-4.2zM14 5.2c.7-.8 1.1-1.9 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg></span>
+        <span class="wn-text"><b>A note about the Mac downloads</b><span>macOS will block the app the first time you open it. Here's why, and how to continue.</span></span>
+        <svg class="wn-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+      </summary>
+      <div class="wn-body">
+        <p>None of the Mac apps here are notarized by Apple yet. Open the <strong>.dmg</strong> and drag the app into <strong>Applications</strong>. The first time you open it, macOS will say it <strong>"could not verify"</strong> the app is free of malware, and only offer <strong>Done</strong> or <strong>Move to Trash</strong>. Click <strong>Done</strong>, then open <strong>System Settings &rarr; Privacy &amp; Security</strong>, scroll down to the line saying the app was blocked, click <strong>Open Anyway</strong> and confirm with your password or Touch ID. You only need to do this once; after that it opens normally.</p>
+        <p><strong>Why they aren't notarized:</strong> notarizing means paying Apple for a developer membership every year, and it has to be renewed to keep working. These apps are free with no ads, so there's no income to cover that. They run natively on both Apple Silicon and Intel Macs with macOS 11 or newer.</p>
+        <p>The warning doesn't mean anything is wrong with the app. It only means Apple hasn't checked it. If you'd rather check for yourself, all the source code is public on GitHub, and every Mac app is built there automatically from that code.</p>
+      </div>
+    </details>
   </div>
 </section>
 
