@@ -120,7 +120,7 @@
   // Start up. The splash shows how much has really arrived.
   const splash = document.getElementById("splash"), msg = document.getElementById("msg"), bar = document.querySelector("#bar i");
   const fail = (m) => { msg.textContent = m; bar.parentNode.hidden = true; };
-  const TOTAL = 2049415;
+  const TOTAL = 2049472;
   window.addEventListener("unhandledrejection", () => { if (!splash.classList.contains("gone")) fail("The presses have jammed. Please reload the page."); });
   if (!window.WebAssembly) fail("This browser is too old to run the game. Please update it.");
   else (async () => {
