@@ -1,12 +1,15 @@
 # techytj.cc — deploy notes
 
-The site is one file: `index.html`. Everything else here is optional.
+The live site is this repo, served by GitHub Pages: push to `main` and it's up in a minute or two.
+Sections 1 to 3 below are only for putting it on a server of your own.
 
 ```
 techytj/
-  index.html         the whole site + the admin page at /#admin
-  site-config.json   optional; written by the admin page, overrides the built-in content
-  DEPLOY.md          this file
+  index.html         the front page. Projects are the LIST near the top of its script
+  img/, icons/       pictures: img/<id>-<1..3>-<640|1280>.webp, and a QR code for each browser game
+  fonts/             Readex Pro, for headings
+  releases.json      versions and files, shown before (or without) GitHub. Refresh: tools/releases.py
+  nana/, tssolitaire/   the browser games, put here by each game's own packaging/web/publish.sh
 ```
 
 ## 1. Put it on the server
