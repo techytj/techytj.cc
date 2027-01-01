@@ -5,10 +5,14 @@ Sections 1 to 3 below are only for putting it on a server of your own.
 
 ```
 techytj/
-  index.html         the front page. Projects are the LIST near the top of its script
+  index.html         the front page
+  site.js, site.css  script and design for every page. Projects are the LIST near the top of site.js
+  games/, apps/      a page for each project, written by tools/pages.py (don't edit them by hand)
+  tools/pages.json   the words on those pages
   img/, icons/       pictures: img/<id>-<1..3>-<640|1280>.webp, and a QR code for each browser game
   fonts/             Readex Pro, for headings
   releases.json      versions and files, shown before (or without) GitHub. Refresh: tools/releases.py
+                     (it also rewrites the pages, sitemap.xml, robots.txt and the cards in index.html)
   nana/, tssolitaire/   the browser games, put here by each game's own packaging/web/publish.sh
 ```
 
