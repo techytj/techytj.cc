@@ -9,14 +9,14 @@
   const installed = navigator.standalone || matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches;
   const device = /iPad/.test(ua) || (apple && !/iPhone|iPod/.test(ua)) ? "iPad" : apple ? "iPhone" : android ? "phone" : "computer";
   // the desktop versions, from this version's release (PCs with an ARM chip on Linux have none)
-  const RELEASE = "https://github.com/techytj/T-S-Solitaire-Trio/releases/download/v2.7.2/";
+  const RELEASE = "https://github.com/techytj/T-S-Solitaire-Trio/releases/download/v2.7.3/";
   const os = apple || android || /CrOS/.test(ua) ? null : /Windows/.test(ua) ? "Windows" : /Macintosh/.test(ua) ? "Mac"
     : /Linux/.test(ua) && !/aarch64|armv/.test(ua) ? "Linux" : null;
   const LINUX = [
-    [/Ubuntu|Debian|Mint/i, "Ubuntu, Debian or Mint", "tstrio_2.7.2_amd64.deb"],
-    [/Fedora/i, "Fedora", "tstrio-2.7.2-1.x86_64.rpm"],
-    [/Arch|Manjaro/i, "Arch", "tstrio-2.7.2-1-x86_64.pkg.tar.zst"],
-    [/./, "Any other Linux (AppImage)", "tstrio-2.7.2-x86_64.AppImage"],
+    [/Ubuntu|Debian|Mint/i, "Ubuntu, Debian or Mint", "tstrio_2.7.3_amd64.deb"],
+    [/Fedora/i, "Fedora", "tstrio-2.7.3-1.x86_64.rpm"],
+    [/Arch|Manjaro/i, "Arch", "tstrio-2.7.3-1-x86_64.pkg.tar.zst"],
+    [/./, "Any other Linux (AppImage)", "tstrio-2.7.3-x86_64.AppImage"],
   ];
   const saved = "serviceWorker" in navigator ? navigator.serviceWorker.ready : new Promise(() => {});
   let offer = null, done = false;
@@ -76,13 +76,13 @@
   function desktop() {
     closeCard();
     if (os === "Windows") {
-      download("TS-Solitaire-Trio-Setup-2.7.2.exe");
+      download("TS-Solitaire-Trio-Setup-2.7.3.exe");
       showSteps("Downloading for Windows", "The installer is on its way to your Downloads folder.", [
-        [down, "Open TS-Solitaire-Trio-Setup-2.7.2.exe when it finishes."],
+        [down, "Open TS-Solitaire-Trio-Setup-2.7.3.exe when it finishes."],
         [play, "If Windows shows a warning, click More info, then Run anyway."],
       ], own);
     } else if (os === "Mac") {
-      download("TS-Solitaire-Trio-2.7.2-macOS.dmg");
+      download("TS-Solitaire-Trio-2.7.3-macOS.dmg");
       showSteps("Downloading for Mac", "Works on Apple Silicon and Intel, macOS 11 or newer.", [
         [down, "Open the downloaded file and drag the game onto Applications."],
         [play, "Open it. If your Mac blocks it, click Done."],
